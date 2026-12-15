@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastSettleAt": "2026-12-14T17:20:52.000Z",
-  "settledWindowId": "2026-12-15-0110",
+  "lastSettleAt": "2026-12-15T13:20:49.000Z",
+  "settledWindowId": "2026-12-15-2110",
   "voteCount": 0,
   "tallySource": "kv",
   "tallies": {
