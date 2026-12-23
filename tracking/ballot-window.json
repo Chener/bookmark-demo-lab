@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "windowId": "2026-12-23-1620",
+  "windowId": "2026-12-23-2350",
   "timezone": "Asia/Shanghai",
   "periodHours": 8,
-  "opensAt": "2026-12-23T08:20:00.000Z",
-  "closesAt": "2026-12-23T08:30:00.000Z",
+  "opensAt": "2026-12-23T15:50:00.000Z",
+  "closesAt": "2026-12-23T16:00:00.000Z",
   "candidates": [],
   "options": {
     "fuel": [
